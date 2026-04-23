@@ -32,12 +32,9 @@ All transactions are recorded with **date and time**, and saved permanently in a
 1. Install Python (if not already installed)
 2. Download or clone this project
 3. Open terminal / command prompt
-4. Run the program:
+4. Run the program
 
-```bash
-python atm.py
-
-🖥️ Menu Options
+#🖥️ Menu Options
 1. Display Balance
 2. Deposit Money
 3. Withdraw Money
